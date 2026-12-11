@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "todo": {
+      "type": "stdio",
+      "command": "/bin/bash",
+      "args": ["-lc", "exec bundle exec ruby mcp_server/server.rb"],
+      "tools": [
+        "create_todo",
+        "list_todos",
+        "update_todo",
+        "delete_todo"
+      ]
+    }
+  }
+}
